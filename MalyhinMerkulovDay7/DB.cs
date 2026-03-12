@@ -9,7 +9,7 @@ namespace MalyhinMerkulovDay7
 {
     internal class DB
     {
-        MySqlConnection connection = new MySqlConnection("server=localhost;port=3306;username=admin;password=Skihyt3fmn7dsa;database=day7");
+        MySqlConnection connection = new MySqlConnection("server=cfif31.ru;port=3306;username=ISPr25-21_MalykhinID;password=ISPr25-21_MalykhinID;database=ISPr25-21_MalykhinID_day7");
 
         public void openConnection()
         {
